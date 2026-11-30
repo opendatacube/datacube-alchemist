@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: '0 0 * * *'
 env:
-  IMAGE_NAME: opendatacube/datacube-alchemist
+  IMAGE_NAME: ghcr.io/opendatacube/datacube-alchemist
 
 permissions: {}
 
