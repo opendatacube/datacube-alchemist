@@ -79,7 +79,7 @@ def test_wofs_and_fc(
         args = [
             "run-one",
             f"--config-file={config}",
-            "--dryrun",
+            # "--dryrun",
             f"--uuid={scene}",
         ]
         rv = run_alchemist(args)
